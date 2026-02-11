@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+
+# Fabric / Minecraft
+run/
+.loom-cache/
+logs/
+crash-reports/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Java
+*.log
+hs_err_pid*

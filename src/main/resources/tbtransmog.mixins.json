@@ -1,0 +1,13 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "com.mervyn.tbtransmog.mixin",
+    "compatibilityLevel": "JAVA_17",
+    "mixins": [],
+    "client": [
+        "BackpackLayerMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

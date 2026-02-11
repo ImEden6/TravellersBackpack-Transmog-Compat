@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "tbtransmog",
+  "version": "${version}",
+  "name": "Traveler's Backpack Transmog Compat",
+  "description": "Compatibility between Traveler's Backpack and Transmog",
+  "authors": [
+    "Mervyn"
+  ],
+  "contact": {
+    "sources": "https://github.com/Mervyn/TravellersBackpack-Transmog-Compat"
+  },
+  "license": "MIT",
+  "icon": "assets/tbtransmog/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mervyn.tbtransmog.TBTransmogClient"
+    ],
+    "main": []
+  },
+  "mixins": [
+    "tbtransmog.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "travelersbackpack": "*",
+    "transmog": "*"
+  }
+}
